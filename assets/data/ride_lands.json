@@ -221,5 +221,133 @@
   "cc718d11-fa15-44ee-87d0-ded989ad61bc": {
     "name": "Star Tours - The Adventures Continue",
     "land": "Tomorrowland"
+  },
+  "a6760f7b-3489-47df-9547-d70dd2d8cb76": {
+    "name": "Disneyland Band at Main Street, U.S.A.",
+    "land": "Main Street, U.S.A."
+  },
+  "eeafc865-a4e0-4dc5-9cea-446108bf7d48": {
+    "name": "Flag Retreat Ceremony",
+    "land": "Main Street, U.S.A."
+  },
+  "8b12916b-a384-4305-838a-c4b07affbb14": {
+    "name": "Main Street Piano Player",
+    "land": "Main Street, U.S.A."
+  },
+  "7884bda0-7016-4dea-9626-d97372dff10b": {
+    "name": "Main Street Straw Hatters",
+    "land": "Main Street, U.S.A."
+  },
+  "6ac8a892-675d-4365-8d7a-2a3d7e0cd4ff": {
+    "name": "Main Street, U.S.A. Holiday Tree Lighting",
+    "land": "Main Street, U.S.A."
+  },
+  "fdf0e3b1-2eeb-42b4-9516-5d43463d021e": {
+    "name": "The Dapper Dans",
+    "land": "Main Street, U.S.A."
+  },
+  "6b92f6ae-c794-484b-8621-92f8e05c28e3": {
+    "name": "The Dickens Yuletide Band at Main Street",
+    "land": "Main Street, U.S.A."
+  },
+  "3220fd76-38e4-49a4-afa3-4842c07203fa": {
+    "name": "Jambalaya Jazz",
+    "land": "New Orleans Square"
+  },
+  "8160b905-b318-41be-84bf-869fb6a55b14": {
+    "name": "The Bootstrappers",
+    "land": "New Orleans Square"
+  },
+  "e9ef1443-c735-43b6-81c6-45e53527cf93": {
+    "name": "Fire of the Rising Moons",
+    "land": "Star Wars: Galaxy's Edge"
+  },
+  "fa0ef252-8002-4c39-934b-46c3231d206e": {
+    "name": "Shadows of Memory: A Skywalker Saga",
+    "land": "Star Wars: Galaxy's Edge"
+  },
+  "cb84b53c-dbb5-483d-a717-00d9259c6484": {
+    "name": "Disneyland Band at Frontierland",
+    "land": "Frontierland"
+  },
+  "8c36ff0b-3a32-4d7b-9388-0516c19277db": {
+    "name": "Fantasmic!",
+    "land": "Frontierland"
+  },
+  "640525ab-75db-4f3c-b917-27ecb7b5ef97": {
+    "name": "Jambalaya Jazz Band on the Mark Twain Riverboat",
+    "land": "Frontierland"
+  },
+  "50cb2431-01ee-437d-9821-be1a9136cf07": {
+    "name": "\"it's a small world\" Holiday Clock Parade and Projection Show",
+    "land": "Fantasyland"
+  },
+  "c1153264-84dd-4ef2-a249-29cc5eddc7eb": {
+    "name": "\"it's a small world\" Holiday Lighting",
+    "land": "Fantasyland"
+  },
+  "95a9cde3-ff1f-40a3-8276-2477ded688f8": {
+    "name": "Bluey's Best Day Ever!",
+    "land": "Fantasyland"
+  },
+  "78568c55-6dcb-4893-a14e-ba7ed9bddaff": {
+    "name": "Disneyland Band at \"it's a small world\" Promenade",
+    "land": "Fantasyland"
+  },
+  "228b9736-f889-469f-92f7-0e89bf150d5c": {
+    "name": "Disneyland Band at Castle Promenade",
+    "land": "Fantasyland"
+  },
+  "33cbbd09-6d93-40d7-b758-9d7b7d3fd2eb": {
+    "name": "Meet Disney Princesses at Royal Hall",
+    "land": "Fantasyland"
+  },
+  "9212c98b-3638-4f0b-bf42-2e2848330e1d": {
+    "name": "Pearly Band at Castle Courtyard",
+    "land": "Fantasyland"
+  },
+  "4119dd28-6da8-46a0-9246-bea86e07ac61": {
+    "name": "Pearly Band near \"it's a small world\"",
+    "land": "Fantasyland"
+  },
+  "72340a8a-b6d2-474f-aca5-5ea7d2d52335": {
+    "name": "Storytelling at Royal Theatre",
+    "land": "Fantasyland"
+  },
+  "34f7bd8a-ec8e-41ac-9d63-d94ffc54f1ef": {
+    "name": "Tapestry of Happiness",
+    "land": "Fantasyland"
+  },
+  "66043687-d166-409d-a895-4f6a8e225939": {
+    "name": "Wintertime Enchantment at Sleeping Beauty's Winter Castle",
+    "land": "Fantasyland"
+  },
+  "5a107a57-9174-4f3f-9be7-625a5d5bb899": {
+    "name": "Mickey's House and Meet Mickey Mouse",
+    "land": "Mickey's Toontown"
+  },
+  "f4fadd1e-cefd-417d-a558-72eca52d238f": {
+    "name": "Disney Holiday Dance Party",
+    "land": "Tomorrowland"
+  },
+  "9a9c4a2c-5ddb-47df-adda-e9f6ccf7864b": {
+    "name": "\"Believe...In Holiday Magic\" Fireworks Spectacular",
+    "land": "Parades & Fireworks"
+  },
+  "ddcbbb3a-129b-41f9-9f69-50c99dfa5eb3": {
+    "name": "A Christmas Fantasy Parade",
+    "land": "Parades & Fireworks"
+  },
+  "4076d728-03bd-47dd-b5b5-c0d79041b6e1": {
+    "name": "Mickey and Minnie's Birthday Cavalcade",
+    "land": "Parades & Fireworks"
+  },
+  "d252d547-a3e4-4ae4-b6ea-e8e4b0849512": {
+    "name": "Mickey's Mix Magic with Fireworks",
+    "land": "Parades & Fireworks"
+  },
+  "3178251f-4570-4ebf-ae2f-fb28edc7534f": {
+    "name": "Mickey's Mix Magic with Projection",
+    "land": "Parades & Fireworks"
   }
 }
